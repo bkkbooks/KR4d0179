@@ -619,6 +619,7 @@ markers:
       ', id: KR4d0179_krp_002-bkkkrnewl126}
   - {type: line-break, offset: 1720, content: '', id: KR4d0179_WYG_002-8a01}
   - {type: punctuation, offset: 1731, content: (, id: KR4d0179_krp_002-bkkpn1}
+  - {type: voice, offset: 1731, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 1732, content: /, id: KR4d0179_krp_002-bkkpn2}
   - {type: punctuation, offset: 1732, content: ), id: KR4d0179_krp_002-bkkpn3}
   - {type: 'kr:newline', offset: 1741, content: '
@@ -915,6 +916,7 @@ markers:
       ', id: KR4d0179_krp_002-bkkkrnewl185}
   - {type: line-break, offset: 2602, content: '', id: KR4d0179_WYG_002-11a06}
   - {type: punctuation, offset: 2608, content: (, id: KR4d0179_krp_002-bkkpn4}
+  - {type: voice, offset: 2608, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 2609, content: /, id: KR4d0179_krp_002-bkkpn5}
   - {type: punctuation, offset: 2609, content: ), id: KR4d0179_krp_002-bkkpn6}
   - {type: 'kr:newline', offset: 2616, content: '
@@ -1042,6 +1044,7 @@ markers:
   - {type: substitution, offset: 2918, original: 强, replacement: 強, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17538}}
   - {type: substitution, offset: 2919, original: 争, replacement: 爭, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19460}}
   - {type: punctuation, offset: 2936, content: (, id: KR4d0179_krp_002-bkkpn7}
+  - {type: voice, offset: 2936, length: 10, name: note, id: n3}
   - {type: punctuation, offset: 2939, content: /, id: KR4d0179_krp_002-bkkpn8}
   - {type: punctuation, offset: 2942, content: ), id: KR4d0179_krp_002-bkkpn9}
   - {type: 'kr:newline', offset: 2942, content: '
@@ -1185,6 +1188,7 @@ markers:
   - {type: line-break, offset: 3279, content: '', id: KR4d0179_WYG_002-14a07}
   - {type: substitution, offset: 3283, original: 㸔, replacement: 看, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19959}}
   - {type: punctuation, offset: 3298, content: (, id: KR4d0179_krp_002-bkkpn13}
+  - {type: voice, offset: 3298, length: 13, name: note, id: n4}
   - {type: punctuation, offset: 3300, content: /, id: KR4d0179_krp_002-bkkpn14}
   - {type: punctuation, offset: 3302, content: ), id: KR4d0179_krp_002-bkkpn15}
   - {type: 'kr:newline', offset: 3302, content: '
@@ -1355,6 +1359,7 @@ markers:
       ', id: KR4d0179_krp_002-bkkkrnewl276}
   - {type: line-break, offset: 3774, content: '', id: KR4d0179_WYG_002-16a07}
   - {type: punctuation, offset: 3788, content: (, id: KR4d0179_krp_002-bkkpn19}
+  - {type: voice, offset: 3788, length: 7, name: note, id: n5}
   - {type: punctuation, offset: 3792, content: /, id: KR4d0179_krp_002-bkkpn20}
   - {type: punctuation, offset: 3795, content: ), id: KR4d0179_krp_002-bkkpn21}
   - {type: 'kr:newline', offset: 3798, content: '
@@ -1523,6 +1528,7 @@ markers:
       ', id: KR4d0179_krp_002-bkkkrnewl310}
   - {type: line-break, offset: 4257, content: '', id: KR4d0179_WYG_002-18a05}
   - {type: punctuation, offset: 4274, content: (, id: KR4d0179_krp_002-bkkpn22}
+  - {type: voice, offset: 4274, length: 14, name: note, id: n6}
   - {type: substitution, offset: 4276, original: 㑹, replacement: 會, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-0002}}
   - {type: punctuation, offset: 4278, content: /, id: KR4d0179_krp_002-bkkpn23}
   - {type: punctuation, offset: 4282, content: ), id: KR4d0179_krp_002-bkkpn24}
@@ -1768,4 +1774,4 @@ markers:
 
       ', id: KR4d0179_krp_002-bkkkrnewl359}
   back: []
-hash: sha256:5f1dd617f50ba5de3bd8c8546e8cd3a6b415a7137268aa984f247e7ec13b708a
+hash: sha256:816cb7803840d943bdda58acc2e7a3527b2caf7e0d89ad70090ae6775440a56a
